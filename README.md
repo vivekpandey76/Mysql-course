@@ -1,5 +1,11 @@
 <div align="center">
 
+<a href="https://buymeacoffee.com/codewithvivek" target="_blank" title="Support CodeWithVivek on Buy Me a Coffee">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50">
+</a>
+
+**☕ If this repo helps you, [buy me a coffee](https://buymeacoffee.com/codewithvivek) to support more free content.**
+
 # 🐬 MySQL — From Zero to Query Master
 
 ### A hands-on, example-driven guide to writing real-world SQL in MySQL
