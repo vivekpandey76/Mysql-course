@@ -116,6 +116,7 @@ SQL questions candidates report from real interview rounds, grouped by company. 
 | Company | Focus | Link |
 |---------|-------|------|
 | Accenture | Latest login per country, never-sold products, pivot/unpivot, de-duplication, rolling averages + theory: `RANK` vs `DENSE_RANK`, `WHERE` vs `HAVING`, `DELETE`/`TRUNCATE`/`DROP` | [Accenture SQL Questions](company-based-questions/accenture_sql_questions.md) |
+| Deloitte | Messy-text filters (`TRIM`/`LOWER`, NULL), latest-N with tie-breakers, above-location-average, `UNION` vs `UNION ALL`, daily streaks, success percentages, `LEAD` time-to-next-order, gaps and islands | [Deloitte SQL Questions](company-based-questions/deloitte_sql_questions.md) |
 | TCS | Nth highest salary, self-join managers, zero-count `LEFT JOIN`s, top-N per group, missing IDs with recursive CTE, cloning tables, two-way routes | [TCS SQL Questions](company-based-questions/tcs_sql_questions.md) |
 
 ## 🗂️ Repository Structure
@@ -157,6 +158,7 @@ mysql/
 │   └── set-01-rolling-sum-pattern.md
 ├── company-based-questions/  # Real interview questions by company
 │   ├── accenture_sql_questions.md
+│   ├── deloitte_sql_questions.md
 │   └── tcs_sql_questions.md
 ├── assets/               # Diagrams & images
 │   ├── Indexing.png
