@@ -2,11 +2,11 @@
 
 > **100 classic SQL interview problems on one shared dataset, each with the expected output, my solution, an explanation of the approach, and an optimised solution wherever mine was wrong, fragile or could be simpler.**
 
-All queries target **MySQL 8.0+**. Every solution in this file (mine and the optimised ones) was executed against [`100_SQL_Dataset.sql`](100_SQL_Dataset.sql) on **MySQL 9.6** and its result compared row by row with the Expected Output.
+All queries target **MySQL 8.0+**. Every solution in this file (mine and the optimised ones) was executed against [`MySQL.sql`](MySQL.sql) on **MySQL 9.6** and its result compared row by row with the Expected Output.
 
 ## 🚀 How to use this set
 
-1. Create a database and load the data: `CREATE DATABASE sql100; USE sql100;` then run [`100_SQL_Dataset.sql`](100_SQL_Dataset.sql).
+1. Create a database and load the data: `CREATE DATABASE sql100; USE sql100;` then run [`MySQL.sql`](MySQL.sql).
 2. Read a question and its Expected Output, and try it yourself first.
 3. Compare with the solution, then read the **Review** to see what an interviewer would push on.
 

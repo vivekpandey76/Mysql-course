@@ -1,9 +1,15 @@
 -- =====================================================================
--- 100 SQL Interview Problems : DATASET
+-- 100 SQL Interview Problems : DATASET (SQL Server)
 -- Run this whole file once, then solve the questions in
--- 100_SQL_Questions_and_Expected_Output.txt
+-- SQL_Server_Solutions.md
 --
--- Works on MySQL 8+, PostgreSQL 12+, SQL Server 2019+ (minor tweaks) and SQLite 3.25+.
+-- For SQL Server 2019+ (DROP TABLE IF EXISTS needs 2016+).
+-- Setup (SSMS / Azure Data Studio / sqlcmd):
+--         CREATE DATABASE sql100;
+--         GO
+--         USE sql100;
+--         GO
+--   then run this file:  sqlcmd -d sql100 -i SQL_Server.sql
 -- All tables are shared across the 100 questions.
 --
 --   departments   8 rows   (2 departments with no employees)
@@ -17,6 +23,8 @@
 --
 -- Reference "today" for every relative-date question: 2024-12-31
 -- =====================================================================
+
+SET NOCOUNT ON;
 
 DROP TABLE IF EXISTS product_stock;
 DROP TABLE IF EXISTS order_items;

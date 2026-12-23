@@ -87,7 +87,7 @@ Real-world SQL problems with datasets, expected output, and fully explained solu
 
 | Set | Focus | Link |
 |-----|-------|------|
-| 1–100 | Nth highest, anti-joins, top-N per group, running totals, `LAG`/`LEAD`, gaps and islands, Pareto, retention and cohorts | [100 SQL Problems](100-SQL-Problems/100_SQL_Questions_and_Solutions.md) · [Dataset](100-SQL-Problems/100_SQL_Dataset.sql) |
+| 1–100 | Nth highest, anti-joins, top-N per group, running totals, `LAG`/`LEAD`, gaps and islands, Pareto, retention and cohorts | [MySQL](100-SQL-Problems/MySQL_Solutions.md) ([dataset](100-SQL-Problems/MySQL.sql)) · [PostgreSQL](100-SQL-Problems/PostgreSQL_Solutions.md) ([dataset](100-SQL-Problems/PostgreSQL.sql)) · [SQL Server](100-SQL-Problems/SQL_Server_Solutions.md) ([dataset](100-SQL-Problems/SQL_Server.sql)) |
 
 ## 🏆 LeetCode SQL 50
 
@@ -139,8 +139,9 @@ mysql/
 │   ├── 12-recursive-cte.md
 │   └── 13-indexes.md
 ├── 100-SQL-Problems/     # 100 interview problems: dataset + solutions
-│   ├── 100_SQL_Dataset.sql
-│   └── 100_SQL_Questions_and_Solutions.md
+│   ├── MySQL.sql / MySQL_Solutions.md
+│   ├── PostgreSQL.sql / PostgreSQL_Solutions.md
+│   └── SQL_Server.sql / SQL_Server_Solutions.md
 ├── interview-questions/  # Practice problem sets with solutions
 │   ├── problem-set-01.md
 │   ├── problem-set-02.md
